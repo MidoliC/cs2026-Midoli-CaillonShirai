@@ -4,6 +4,7 @@ Course page: <https://cs2026-tohoku.vercel.app>
 
 ## Download (one time)
 
+In VS Code terminal:
 ```bash
 git clone https://github.com/quangvnai/cs2026-tohoku.git
 ```
